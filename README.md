@@ -8,7 +8,6 @@
 ### with AI-powered appointment booking · Real-time database · Dual theme system
 
 [![Live Demo](https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Site-008389?style=for-the-badge)](https://santo-cuore-salud.vercel.app)
-[![Private Repo](https://img.shields.io/badge/📁_Source-Private_Repo-6c757d?style=for-the-badge)](https://github.com/Diegofbis63/Santo-Cuore-Salud)
 
 </div>
 
